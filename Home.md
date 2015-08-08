@@ -1,4 +1,4 @@
-#Installation
+##Installation
 
 For this app you will need mongo db running in the environment.<br>
 1. Download the build from github<br>
